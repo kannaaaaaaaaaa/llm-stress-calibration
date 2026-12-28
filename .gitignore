@@ -1,0 +1,7 @@
+.env*
+/data/
+/results/
+/logs/
+*.pdf
+__pycache__/
+.venv/
